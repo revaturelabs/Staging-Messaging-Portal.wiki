@@ -1,13 +1,13 @@
-#Welcome to the Staging-Messaging-Portal wiki!
-##Guide for working on the Staging Management Portal (SMP)
+# Welcome to the Staging-Messaging-Portal wiki!
+## Guide for working on the Staging Management Portal (SMP)
 
-##Get github access from SM
+## Get github access from SM
 The first step, upon being added to the SMP project, is to have the Staging Manager (currently Stanley Medikonda) add you to the Github project.
 Project can be found here:
-https://github.com/stanleyrevature/Staging-Messaging-Portal 
+<https://github.com/stanleyrevature/Staging-Messaging-Portal> 
 You will then also need to be added to the various SMP/Staging channels in the Revature Slack
 
-##Branching design
+## Branching design
 The branching format that SMP will be using is as follows
 (Naming format?)
 - Personal/Team/Feature branch
@@ -32,13 +32,13 @@ The branching format that SMP will be using is as follows
  * The RDS will be hosted here:
 staging-smp.cvoui7q38caj.us-east-2.rds.amazonaws.com:1521:ORCL 
 
-##Jenkins can be found here:
+## Jenkins can be found here:
 <ec2-52-15-192-46.us-east-2.compute.amazonaws.com>
 Username and password are to be created by the user trying to access it
 (Security roles have been setup to prevent anyone from just signing in and doing anything)
 
-#Setup guide for the EC2’s
-###Setup for the EC2’s are as follows:
+## Setup guide for the EC2’s
+### Setup for the EC2’s are as follows:
 -Upon logging into the server, run sudo yum update
 -Download maven-3.5.0.tar.gz and java-8-jdk.rpm
 -Send both of those files over to the EC2’s
@@ -77,5 +77,5 @@ Username and password are to be created by the user trying to access it
 -`sudo ssh-keygen`
 -Keys can be found under /root/.ssh/authorized_keys
 
-##Jenkins setup
+## Jenkins setup
 -This can be found under the DevOps folder in the Jenkins file
