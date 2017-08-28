@@ -6,7 +6,7 @@ The first step, upon being added to the SMP project, is to have the Staging Mana
 
 Project can be found here:
 
-<github.com/stanleyrevature/Staging-Messaging-Portal> 
+github.com/stanleyrevature/Staging-Messaging-Portal
 
 You will then also need to be added to the various SMP/Staging channels in the Revature Slack
 
@@ -31,7 +31,7 @@ The branching format that SMP will be using is as follows(Naming format?)
     + Production will also be on a separate server and RDS from Development and Testing
     * Web application will be hosted here:
 
-<ec2-18-220-252-48.us-east-2.compute.amazonaws.com>
+ec2-18-220-252-48.us-east-2.compute.amazonaws.com
  * The RDS will be hosted here:
 
 staging-smp.cvoui7q38caj.us-east-2.rds.amazonaws.com:1521:ORCL 
